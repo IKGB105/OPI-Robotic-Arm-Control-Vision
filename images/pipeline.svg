@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="500" viewBox="0 0 1240 500" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a5563"/></marker><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1b2430" flood-opacity="0.12"/></filter></defs>
+<rect width="1240" height="500" fill="#ffffff"/>
+<rect x="255" y="20" width="735" height="460" rx="14" fill="#f7f9fb" stroke="#c9d1db" stroke-dasharray="6 5"/>
+<text x="269" y="42" font-size="13" font-weight="600" fill="#6b7685" letter-spacing="0.5">ORANGE PI 4 PRO · PYTHON, 10 FPS LOOP</text>
+<path d="M175.0,240.0 L285.0,240.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="211.9" y="219.0" width="36.2" height="42" rx="6" fill="#ffffff" stroke="#dde3ea"/>
+<text x="230.0" y="236.0" font-size="12.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" text-anchor="middle" fill="#3d4651">USB</text>
+<text x="230.0" y="254.0" font-size="12.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" text-anchor="middle" fill="#3d4651">adb</text>
+<path d="M455.0,220.0 L478.0,220.0 L478.0,120.0 L500.0,120.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M455.0,260.0 L478.0,260.0 L478.0,360.0 L500.0,360.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M710.0,120.0 L733.0,120.0 L733.0,214.0 L755.0,214.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M710.0,360.0 L733.0,360.0 L733.0,266.0 L755.0,266.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M965.0,207.5 L995.0,207.5 L995.0,130.0 L1030.0,130.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M1125.0,190.0 L1125.0,250.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M860.0,305.0 L860.0,375.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M965.0,420.0 L1030.0,420.0" fill="none" stroke="#4a5563" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="975.7" y="408.0" width="43.6" height="24" rx="6" fill="#ffffff" stroke="#dde3ea"/>
+<text x="997.5" y="425.0" font-size="12.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" text-anchor="middle" fill="#3d4651">HTTP</text>
+<g filter="url(#sh)"><rect x="15" y="190" width="160" height="100" rx="12" fill="#f1f3f6" stroke="#7a8594" stroke-width="2"/></g>
+<rect x="15" y="190" width="6" height="100" rx="3" fill="#7a8594"/>
+<text x="95.0" y="236.5" font-size="17" font-weight="700" text-anchor="middle" fill="#3d4651">Android phone</text>
+<text x="95.0" y="260.5" font-size="13.5" text-anchor="middle" fill="#3d4651">IP Webcam app</text>
+<g filter="url(#sh)"><rect x="285" y="190" width="170" height="100" rx="12" fill="#e6f6f6" stroke="#1f9a9a" stroke-width="2"/></g>
+<rect x="285" y="190" width="6" height="100" rx="3" fill="#1f9a9a"/>
+<text x="370.0" y="227.0" font-size="17" font-weight="700" text-anchor="middle" fill="#146e6e">OpenCV</text>
+<text x="370.0" y="251.0" font-size="13.5" text-anchor="middle" fill="#3d4651">grabber thread,</text>
+<text x="370.0" y="270.0" font-size="13.5" text-anchor="middle" fill="#3d4651">latest frame only</text>
+<g filter="url(#sh)"><rect x="500" y="70" width="210" height="100" rx="12" fill="#f2ecfb" stroke="#7b4fd0" stroke-width="2"/></g>
+<rect x="500" y="70" width="6" height="100" rx="3" fill="#7b4fd0"/>
+<text x="605.0" y="107.0" font-size="17" font-weight="700" text-anchor="middle" fill="#55339a">PoseLandmarker</text>
+<text x="605.0" y="131.0" font-size="13.5" text-anchor="middle" fill="#3d4651">lite · hip, shoulder,</text>
+<text x="605.0" y="150.0" font-size="13.5" text-anchor="middle" fill="#3d4651">elbow, wrist  (thread 1)</text>
+<g filter="url(#sh)"><rect x="500" y="310" width="210" height="100" rx="12" fill="#f2ecfb" stroke="#7b4fd0" stroke-width="2"/></g>
+<rect x="500" y="310" width="6" height="100" rx="3" fill="#7b4fd0"/>
+<text x="605.0" y="347.0" font-size="17" font-weight="700" text-anchor="middle" fill="#55339a">HandLandmarker</text>
+<text x="605.0" y="371.0" font-size="13.5" text-anchor="middle" fill="#3d4651">21 points · pinch</text>
+<text x="605.0" y="390.0" font-size="13.5" text-anchor="middle" fill="#3d4651">(thread 2)</text>
+<g filter="url(#sh)"><rect x="755" y="175" width="210" height="130" rx="12" fill="#eaf2fd" stroke="#2f6fdb" stroke-width="2"/></g>
+<rect x="755" y="175" width="6" height="130" rx="3" fill="#2f6fdb"/>
+<text x="860.0" y="217.5" font-size="17" font-weight="700" text-anchor="middle" fill="#1c4fa8">geometry.py</text>
+<text x="860.0" y="241.5" font-size="13.5" text-anchor="middle" fill="#3d4651">joint angles</text>
+<text x="860.0" y="260.5" font-size="13.5" text-anchor="middle" fill="#3d4651">pick best arm</text>
+<text x="860.0" y="279.5" font-size="13.5" text-anchor="middle" fill="#3d4651">EMA smoothing 0.3</text>
+<g filter="url(#sh)"><rect x="1030" y="70" width="190" height="120" rx="12" fill="#fdf1e4" stroke="#e07b16" stroke-width="2"/></g>
+<rect x="1030" y="70" width="6" height="120" rx="3" fill="#e07b16"/>
+<text x="1125.0" y="117.0" font-size="17" font-weight="700" text-anchor="middle" fill="#a4560c">sysfs PWM</text>
+<text x="1125.0" y="141.0" font-size="13.5" text-anchor="middle" fill="#3d4651">50 Hz, 1–2 ms</text>
+<text x="1125.0" y="160.0" font-size="13.5" text-anchor="middle" fill="#3d4651">4 servo channels</text>
+<g filter="url(#sh)"><rect x="1030" y="250" width="190" height="100" rx="12" fill="#fdecec" stroke="#d64545" stroke-width="2"/></g>
+<rect x="1030" y="250" width="6" height="100" rx="3" fill="#d64545"/>
+<text x="1125.0" y="287.0" font-size="17" font-weight="700" text-anchor="middle" fill="#9c2727">EX2BrazoPS4</text>
+<text x="1125.0" y="311.0" font-size="13.5" text-anchor="middle" fill="#3d4651">base · shoulder</text>
+<text x="1125.0" y="330.0" font-size="13.5" text-anchor="middle" fill="#3d4651">elbow · gripper</text>
+<g filter="url(#sh)"><rect x="755" y="375" width="210" height="90" rx="12" fill="#e9f6ee" stroke="#2e9a5a" stroke-width="2"/></g>
+<rect x="755" y="375" width="6" height="90" rx="3" fill="#2e9a5a"/>
+<text x="860.0" y="416.5" font-size="17" font-weight="700" text-anchor="middle" fill="#1d6e3e">web_preview.py</text>
+<text x="860.0" y="440.5" font-size="13.5" text-anchor="middle" fill="#3d4651">MJPEG page :5000</text>
+<g filter="url(#sh)"><rect x="1030" y="385" width="190" height="70" rx="12" fill="#f1f3f6" stroke="#7a8594" stroke-width="2"/></g>
+<rect x="1030" y="385" width="6" height="70" rx="3" fill="#7a8594"/>
+<text x="1125.0" y="416.5" font-size="17" font-weight="700" text-anchor="middle" fill="#3d4651">Any browser</text>
+<text x="1125.0" y="440.5" font-size="13.5" text-anchor="middle" fill="#3d4651">live skeleton + angles</text>
+</svg>

@@ -1,10 +1,22 @@
+<p align="center">
+  <img src="images/banner.jpg" alt="Robotic arm controlled by vision" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/board-Orange%20Pi%204%20Pro-e07b16" alt="Orange Pi 4 Pro">
+  <img src="https://img.shields.io/badge/vision-MediaPipe-7b4fd0" alt="MediaPipe">
+  <img src="https://img.shields.io/badge/language-Python-2f6fdb" alt="Python">
+  <img src="https://img.shields.io/badge/servos-sysfs%20PWM-d64545" alt="sysfs PWM">
+</p>
+
 # OPI Robotic Arm Control Vision
 
 Real-time control of the EX2BrazoPS4 robotic arm (Orange Pi 4 Pro) by
 copying a person's right arm, using a phone as the camera and MediaPipe
-for pose/hand detection. No glove, no sensors, no physical controller --
+for pose/hand detection. No glove, no sensors, no physical controller:
 the camera watches the arm and the robot copies it.
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/9519b961-aade-4921-9d1a-944e13fb84d8" />
+
+![Test bench: phone camera, Orange Pi and the arm](images/setup.jpg)
 
 ## How it works
 
@@ -15,14 +27,18 @@ Pi. Two small MediaPipe models run in parallel on every frame:
 - `HandLandmarker` -- locates the 21 hand points, to tell if the hand is
   open or closed.
 
+<p align="center"><img src="images/pipeline.svg" alt="Processing pipeline" width="100%"></p>
+
 Those points are used to compute 4 angles, one per servo:
 
-| Real joint                     | How it's computed                          | Servo         |
-|---------------------------------|---------------------------------------------|---------------|
-| Shoulder                        | angle at hip-shoulder-elbow                  | Servo X       |
-| Elbow                           | angle at shoulder-elbow-wrist                | Servo Y       |
-| Base rotation                   | torso/shoulder-line rotation                 | Servo D-pad   |
-| Open/closed hand (gripper)      | thumb-index distance (pinch), sent binary     | Servo gripper |
+<p align="center"><img src="images/joint-mapping.svg" alt="How each joint angle maps to a servo" width="100%"></p>
+
+| Real joint | How it's computed | Servo | PWM channel |
+|---|---|---|---|
+| Shoulder | angle at hip-shoulder-elbow | Servo X | 2 |
+| Elbow | angle at shoulder-elbow-wrist | Servo Y | 4 |
+| Base rotation | torso rotation from the shoulder line's depth, −90..90° mapped to 0..180° | Servo D-pad | 0 |
+| Open/closed hand (gripper) | thumb-index distance (pinch), sent binary | Servo gripper | 3 |
 
 The arm doesn't have a wrist joint -- it has a base rotation instead,
 confirmed by moving each PWM channel by hand. The gripper servo is a
@@ -40,7 +56,7 @@ same network, no monitor or cable needed on the Orange Pi itself.
 - Orange Pi 4 Pro (RK3588) -- runs detection and drives the servos via
   sysfs PWM (`/sys/class/pwm/pwmchip0`), same as the original PS4
   controller version of this arm.
-- EX2BrazoPS4 arm, 4 servos (shoulder, elbow, wrist, gripper).
+- EX2BrazoPS4 arm, 4 servos (base, shoulder, elbow, gripper).
 - Android phone running the **IP Webcam** app, connected to the Orange Pi
   with a USB cable (faster and more stable than wifi).
 - The RK3588 gets quite hot running the models non-stop -- a heatsink
